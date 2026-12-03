@@ -1,0 +1,13 @@
+.spotlight-tracker .st-bar { display: flex; gap: 6px; margin-bottom: 6px; }
+.spotlight-tracker .st-bar button { flex: 1; line-height: 1.6; }
+.spotlight-tracker .st-row { display: flex; align-items: center; gap: 6px; padding: 4px 6px; margin-bottom: 3px;
+  border-left: 5px solid #4caf50; background: rgba(0, 0, 0, .12); }
+.spotlight-tracker .st-row.warn { border-left-color: #f0b429; }
+.spotlight-tracker .st-row.alert { border-left-color: #e53935; background: rgba(229, 57, 53, .18); }
+.spotlight-tracker .st-row.away { border-left-color: #777; opacity: .45; }
+.spotlight-tracker .st-name { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.spotlight-tracker .st-name small { opacity: .65; display: block; }
+.spotlight-tracker .st-time { width: 62px; text-align: right; font-variant-numeric: tabular-nums; font-weight: bold; }
+.spotlight-tracker .st-row button { width: 28px; height: 28px; padding: 0; flex: none; }
+.spotlight-tracker .st-paused { text-align: center; padding: 3px; opacity: .8; }
+.spotlight-tracker .st-row button.on { background: #7a5c2e; color: #fff; }

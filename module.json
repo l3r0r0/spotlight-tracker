@@ -1,0 +1,28 @@
+{
+  "id": "spotlight-tracker",
+  "title": "Spotlight Tracker",
+  "description": "GM-only panel: how long each player has gone without the spotlight. Manual reset plus automatic reaction to rolls, token moves and combat turns.",
+  "version": "0.1.0",
+  "authors": [
+    {
+      "name": "l3r0r0"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14.370"
+  },
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "styles": [
+    {
+      "src": "styles/spotlight.css"
+    }
+  ],
+  "license": "MIT",
+  "url": "https://github.com/l3r0r0/spotlight-tracker",
+  "bugs": "https://github.com/l3r0r0/spotlight-tracker/issues",
+  "manifest": "https://github.com/l3r0r0/spotlight-tracker/releases/latest/download/module.json",
+  "download": "https://github.com/l3r0r0/spotlight-tracker/releases/download/v0.1.0/module.zip"
+}
